@@ -4,7 +4,7 @@ Working notes from building GONE with AI agents. They are kept as they were writ
 
 | File | What it is |
 |---|---|
-| `GONE_BACKLOG.md` | the live backlog |
+| `GONE_BACKLOG.md` | the working backlog, in Russian, last reconciled with the code on 2026-06-29; open work since then is in [issues](https://github.com/robvagin/gone-player/issues) |
 | `GONE_SYSTEM_TOC.md` | map of the codebase: feature → file |
 | `GONE_AGENT_CONTEXT.md` | short context every agent session starts with |
 | `GONE_AI_HANDOFF.md` | handoff between sessions |
@@ -12,6 +12,7 @@ Working notes from building GONE with AI agents. They are kept as they were writ
 | `codex-tasks.md` | tasks handed to Codex |
 | `GONE_Tasks_Beta08.md` | task queue for Beta 0.8–0.9 |
 | `GONE_AUDIT.md`, `GONE_Code_Audit_Recommendations_2026-05-12.md`, `GONE_Deep_Audit_Recommendations_2026-05-12.md`, `GONE_Claude_Final_Sweep.md` | code audits and their follow-ups |
+| `audit-2026-10-05/` | the October 2026 audit, in Russian: report, 14 patches and the scripts that verified them; merged in [#10](https://github.com/robvagin/gone-player/pull/10) |
 | `website/` | design brief for the GONE landing page |
 | `assets/` | images used by the README |
 

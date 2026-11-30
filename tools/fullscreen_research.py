@@ -190,7 +190,7 @@ def main() -> None:
     api_key      = os.environ["ANTHROPIC_API_KEY"]
     github_token = os.environ["GITHUB_TOKEN"]
     pr_number    = os.environ.get("PR_NUMBER", "1")
-    repo         = os.environ.get("REPO", "robvagin-beep/gone-player")
+    repo         = os.environ.get("REPO", "robvagin/gone-player")
 
     client = anthropic.Anthropic(api_key=api_key)
     message = call_claude_with_retry(client,

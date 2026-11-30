@@ -15,7 +15,7 @@ Result posted as a PR comment.
 import os, json, time, re, anthropic, urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
-REPO         = os.environ.get("REPO", "robvagin-beep/gone-player")
+REPO         = os.environ.get("REPO", "robvagin/gone-player")
 PR_NUMBER    = os.environ.get("PR_NUMBER", "1")
 GITHUB_TOKEN = os.environ["GITHUB_TOKEN"]
 API_KEY      = os.environ["ANTHROPIC_API_KEY"]

@@ -16,6 +16,10 @@
   <a href="#vibe-coded-by-a-designer">How it was made</a>
 </p>
 
+<p align="center">
+  <img src="docs/assets/social-preview.png" width="760" alt="The GONE player: track header with BPM and waveform, transport, and a playlist sorted by tempo">
+</p>
+
 ---
 
 Your music lives in folders. Your set starts in half an hour. You don't need a library, a sync engine or a beat grid yet; you need to hear what fits.

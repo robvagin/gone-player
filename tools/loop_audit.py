@@ -12,7 +12,7 @@ Robert only needs to approve or close the resulting PR.
 """
 import os, json, time, subprocess, re, anthropic, urllib.request, urllib.error
 
-REPO          = os.environ.get("REPO", "robvagin-beep/gone-player")
+REPO          = os.environ.get("REPO", "robvagin/gone-player")
 PR_NUMBER     = os.environ.get("PR_NUMBER", "1")
 AUDIT_COMMENT = os.environ.get("AUDIT_COMMENT", "")
 COMMENT_ID    = os.environ.get("COMMENT_ID", "0")
